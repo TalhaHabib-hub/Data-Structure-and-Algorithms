@@ -1,5 +1,5 @@
 // Data Structures and Algorithms (DSA)
-// ├── Data Structures
+// ├── Data Structures (memory organization technique)
 // │   ├── Organize and store data in memory
 // │   ├── Help access and modify data efficiently
 // │   └── Support faster processing and better resource usage
