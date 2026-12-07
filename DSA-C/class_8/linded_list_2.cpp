@@ -12,8 +12,8 @@ int main(){
   Node *c = new Node{'C', nullptr};
   a->nex_ptr = b;
   b->nex_ptr = c;
-  Node *head = a;// start
-  for (Node* p = head; p != nullptr; p = p->nex_ptr)
+  
+  for (Node* p = a; p != nullptr; p = p->nex_ptr)
          cout << p->data << " -> ";
 
   cout << "NULL" << endl;

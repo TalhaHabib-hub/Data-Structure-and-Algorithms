@@ -4,7 +4,7 @@ using namespace std;
 class Node{
   public:
   char data;
-    Node *nex_ptr;
+  Node *nex_ptr;
      Node (char x){
        data = x;
        nex_ptr = NULL;
@@ -19,6 +19,7 @@ class  linked_list{
        str_ptr = NULL;
        end_ptr = NULL;
      }
+     //inserting at start
      void Inser_at_start(char y){
        Node *node_1 = new Node(y);// pointing A | pointing B |pointing C
        if(str_ptr == NULL){
@@ -30,19 +31,38 @@ class  linked_list{
          str_ptr = node_1;  
        }
      }
+     //starting f
+     void Insert_at_end(char j){
+       Node *node = new Node(j);
+       if(str_ptr == NULL){
+         str_ptr = node;
+         end_ptr = node;
+       }else{
+         end_ptr->nex_ptr = node;
+         end_ptr = node;
+          }
+     }
+
      void print(){
        for (Node *i = str_ptr; i != NULL; i = i->nex_ptr){
-         cout << i->data << " <-- ";
+         cout << i->data << " -> ";
        }
      }
+
+     //delete from the start
+     // delete from the end
 };
 
 int main (){
   linked_list object_1;
-  object_1.Inser_at_start('A');
-  object_1.Inser_at_start('B');
-  object_1.Inser_at_start('C');
-  object_1.Inser_at_start('D');
-  object_1.Inser_at_start('E');
+  object_1.Insert_at_end('A');
+  object_1.Insert_at_end('B');
+  object_1.Insert_at_end('C');
+  // object_1.Inser_at_start('B');
+  // object_1.Inser_at_start('C');
+  // object_1.Inser_at_start('D');
+  // object_1.Inser_at_start('E');
   object_1.print();
+  // cout << "__________________";
+  
 }
