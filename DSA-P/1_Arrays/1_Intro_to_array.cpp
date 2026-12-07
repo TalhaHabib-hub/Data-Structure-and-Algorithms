@@ -143,4 +143,45 @@ Arrays:
 
 Syntax:
 type_of_array identifier[size];
+
+
+Linear vs Non-linear
+Linear: elements form a sequence, each has one predecessor and one successor (array, list, stack,
+queue).
+Non-linear: an element may connect to many others
+(tree, graph).
+
+
+Abstract Data Types(ADT)
+An Abstract Data Type is a mathematical model of a data
+structure that specifies the type of data stored and the operations allowed, without saying how they are implemented.
+
+
+BASIC OPERATIONS ON DATA STRUCTURES
+Traverse
+visit each
+element once
+
+Search
+find an element
+or its position
+
+Insert
+add a new
+element
+
+Delete
+remove an
+element
+
+Update
+change a stored
+value
+↕
+Sort
+arrange in order
+
+Merge
+combine two
+sorted lists
 */

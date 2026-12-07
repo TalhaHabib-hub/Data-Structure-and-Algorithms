@@ -1,18 +1,21 @@
 /*	🌿 𝔸𝕝𝕝𝕒𝕙 🌿	*/
-#include<iostream>
+#include <iostream>
 using namespace std;
 
-int Linear_Search(int arr[], int size,int toFind){
-  for (int i = 0; i < size;i++){
-    if(arr[i]==toFind){
+int Linear_Search(int arr[], int size, int toFind)
+{
+  for (int i = 0; i < size; i++)
+  {
+    if (arr[i] == toFind)
+    {
       return i;
     }
   }
   return -1;
-  
 }
 
-int main(){
+int main()
+{
   int size = 6;
   //-----This was my try without starting the lecture and I did it correctly , hurrahhhhh..!--------------
   int array[size] = {3, 23, 42, 23, 45, 99};
@@ -20,8 +23,35 @@ int main(){
 
   cout << "if index is -1 means not exist in the array" << endl;
   //--------------------------------------------
-
-
+  cout << "------------------------" << endl;
+  /*
+  An array is a collection of elements of the same type stored in
+ contiguous (side-by-side) memory locations, each reached by an
+index
+  */
+  int a[5] = {40, 10, 30, 20, 50};
+  int n = 5;
+  cout << "Traverse: ";
+  for (int i = 0; i < n; i++)
+    cout << a[i] << " "; // visit every element
+  int key = 30, pos = -1;
+  for (int i = 0; i < n; i++)
+    if (a[i] == key)
+      pos = i; // search
+  cout << "\nSearch 30 -> index " << pos << endl;
+  a[1] = 99; // update
+  cout << "Update a[1]=99 -> " << a[1] << endl;
+  for (int i = 0; i < n - 1; i++) // sort (bubble)
+    for (int j = 0; j < n - 1 - i; j++)
+      if (a[j] > a[j + 1])
+        swap(a[j], a[j + 1]);
+  cout << "Sorted: ";
+  for (int i = 0; i < n; i++)
+    cout << a[i] << " ";
+  /*
+  Every data structure is judged by how fast and how memory-cheap it performs these operations. Later weeks measure that
+  cost with Big-O.
+  */
   return 0;
 }
 
