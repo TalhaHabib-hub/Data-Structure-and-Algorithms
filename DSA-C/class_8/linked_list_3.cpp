@@ -42,15 +42,39 @@ class  linked_list{
          end_ptr = node;
           }
      }
+     void delete_from_start(){
+      if(str_ptr == NULL){
+        cout << "Linked list is empty " << endl;
+        return;
+      }else{
+        Node *temp_ptr = str_ptr;
+        str_ptr = str_ptr->nex_ptr;
+        temp_ptr->nex_ptr = NULL;
+        delete temp_ptr;
+      }
 
+     }
      void print(){
        for (Node *i = str_ptr; i != NULL; i = i->nex_ptr){
          cout << i->data << " -> ";
        }
      }
 
-     //delete from the start
      // delete from the end
+     void delete_from_end(){
+      if (str_ptr == NULL){
+        cout<<"empty linked list "<<endl;
+        return;
+      }else{
+        Node *temp = str_ptr;
+        while(temp->nex_ptr != end_ptr){
+          temp = temp->nex_ptr;
+        } 
+        end_ptr = temp;
+        delete temp->nex_ptr;
+        end_ptr->nex_ptr = NULL;
+      }
+     }
 };
 
 int main (){
@@ -63,6 +87,10 @@ int main (){
   // object_1.Inser_at_start('D');
   // object_1.Inser_at_start('E');
   object_1.print();
+  cout << endl;
+  object_1.delete_from_end();
+  object_1.print();
+
   // cout << "__________________";
   
 }
